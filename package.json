@@ -1,0 +1,16 @@
+{
+  "name": "nodejsproject_2",
+  "version": "1.0.0",
+  "description": "Server setup and api",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sourav Das",
+  "license": "ISC",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  }
+}
